@@ -1,0 +1,18 @@
+export { createVerifierAgentRunner } from './agentVerifier';
+export { coverageGaps, readRequiredEvidence } from './evidenceCoverage';
+export {
+  type ExecuteVerifyParams,
+  type VerifierAgentRunner,
+  VerifyExecutorService,
+} from './executor';
+export { computeFalseFlags, VerifyFeedbackService } from './feedbackService';
+export { runVerifyOnCompletion } from './lifecycle';
+export { type GeneratePlanParams, VerifyPlanGeneratorService } from './planGenerator';
+export {
+  createRepairRunner,
+  maybeAutoRepair,
+  type RepairSpawner,
+  VerifyRepairService,
+} from './repairService';
+export { type GenerateReportParams, VerifyReporterService } from './reporter';
+export { VerifyStatusService } from './statusService';
